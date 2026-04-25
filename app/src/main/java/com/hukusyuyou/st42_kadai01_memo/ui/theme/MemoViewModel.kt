@@ -1,4 +1,4 @@
-package com.hukusyuyou.st42_kadai01_memo
+package com.hukusyuyou.st42_kadai01_memo.ui.theme
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.material3.Button

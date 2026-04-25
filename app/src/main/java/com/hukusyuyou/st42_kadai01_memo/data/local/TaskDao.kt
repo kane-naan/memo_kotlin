@@ -1,4 +1,4 @@
-package com.hukusyuyou.st42_kadai01_memo
+package com.hukusyuyou.st42_kadai01_memo.data.local
 
 import androidx.room.Dao
 import androidx.room.Delete

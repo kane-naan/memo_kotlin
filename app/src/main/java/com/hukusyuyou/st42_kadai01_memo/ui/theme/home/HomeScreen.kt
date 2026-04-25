@@ -1,4 +1,4 @@
-package com.hukusyuyou.st42_kadai01_memo
+package com.hukusyuyou.st42_kadai01_memo.ui.theme.home
 
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.padding

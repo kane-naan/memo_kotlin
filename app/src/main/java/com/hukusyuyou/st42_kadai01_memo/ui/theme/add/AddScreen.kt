@@ -1,4 +1,4 @@
-package com.hukusyuyou.st42_kadai01_memo
+package com.hukusyuyou.st42_kadai01_memo.ui.theme.add
 
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding

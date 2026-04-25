@@ -1,5 +1,7 @@
-package com.hukusyuyou.st42_kadai01_memo
+package com.hukusyuyou.st42_kadai01_memo.data
 
+import com.hukusyuyou.st42_kadai01_memo.data.local.Task
+import com.hukusyuyou.st42_kadai01_memo.data.local.TaskDao
 import kotlinx.coroutines.flow.Flow
 
 class TaskRepository {

@@ -1,4 +1,4 @@
-package com.hukusyuyou.st42_kadai01_memo.ui.theme
+package com.hukusyuyou.st42_kadai01_memo.ui.theme.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
